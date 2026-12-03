@@ -35,13 +35,13 @@ var page = template.Must(template.New("page").Parse(`<!doctype html>
   h1 { font-size: 2.2rem; margin: 12px 0 6px; }
   p { color: var(--suave); margin: 6px 0; }
   code { background: rgb(242 159 5 / .15); padding: 2px 8px; border-radius: 6px; color: var(--texto); }
-  .flor { font-size: 3rem; display: inline-block; animation: latido 1.6s ease-in-out infinite; }
-  @keyframes latido { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.12); } 30% { transform: scale(1); } }
-  @media (prefers-reduced-motion: reduce) { .flor { animation: none; } }
+  .foca { font-size: 3rem; display: inline-block; animation: nadar 2.4s ease-in-out infinite; }
+  @keyframes nadar { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-12px) rotate(8deg); } }
+  @media (prefers-reduced-motion: reduce) { .foca { animation: none; } }
 </style></head>
 <body><div class="picado" aria-hidden="true"></div>
 <main>
-  <span class="flor" aria-hidden="true">🌼</span>
+  <span class="foca" aria-hidden="true">🦭</span>
   <h1>{{.Saludo}}</h1>
   <p>Desplegada por <b>rendimiento</b> · versión <code>{{.Version}}</code></p>
   <p>servidor <code>{{.Host}}</code> · encendida hace {{.Encendida}} · visita n.º {{.Visitas}}</p>
