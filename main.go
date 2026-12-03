@@ -35,13 +35,23 @@ var page = template.Must(template.New("page").Parse(`<!doctype html>
   h1 { font-size: 2.2rem; margin: 12px 0 6px; }
   p { color: var(--suave); margin: 6px 0; }
   code { background: rgb(242 159 5 / .15); padding: 2px 8px; border-radius: 6px; color: var(--texto); }
-  .foca { font-size: 3rem; display: inline-block; animation: nadar 2.4s ease-in-out infinite; }
+  .foca { width: 120px; height: auto; display: inline-block; animation: nadar 2.4s ease-in-out infinite; }
   @keyframes nadar { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-12px) rotate(8deg); } }
   @media (prefers-reduced-motion: reduce) { .foca { animation: none; } }
 </style></head>
 <body><div class="picado" aria-hidden="true"></div>
 <main>
-  <span class="foca" aria-hidden="true">🦭</span>
+  <svg class="foca" aria-hidden="true" viewBox="0 0 120 80" width="120" height="80" xmlns="http://www.w3.org/2000/svg">
+    <path d="M8 62 C4 40 22 22 46 22 C54 8 76 6 84 20 C100 22 114 34 112 50 C110 66 90 72 64 72 C40 72 14 74 8 62 Z" fill="#8c9aa8"/>
+    <path d="M30 64 C40 72 70 74 96 68 C80 76 44 78 30 64 Z" fill="#b8c3cd"/>
+    <path d="M96 56 C108 56 118 66 114 74 C106 70 98 66 96 56 Z" fill="#6f7d8b"/>
+    <ellipse cx="78" cy="38" rx="14" ry="11" fill="#c9d2da"/>
+    <circle cx="70" cy="30" r="3.5" fill="#1b1b1b"/>
+    <circle cx="69" cy="29" r="1.1" fill="#fff"/>
+    <ellipse cx="86" cy="36" rx="4" ry="3" fill="#1b1b1b"/>
+    <path d="M80 42 Q84 46 90 42" stroke="#1b1b1b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M78 38 h-14 M78 41 l-13 4 M80 35 l-12 -4" stroke="#fff" stroke-width="1" stroke-linecap="round"/>
+  </svg>
   <h1>{{.Saludo}}</h1>
   <p>Desplegada por <b>rendimiento</b> · versión <code>{{.Version}}</code></p>
   <p>servidor <code>{{.Host}}</code> · encendida hace {{.Encendida}} · visita n.º {{.Visitas}}</p>
