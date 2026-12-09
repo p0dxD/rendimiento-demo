@@ -56,7 +56,7 @@ func TestHace(t *testing.T) {
 }
 
 func TestCandidatoDeIntegracion(t *testing.T) {
-	if code, _ := get(t, "/healthz"); code != http.StatusOK {
-		t.Fatalf("healthz = %d", code)
+	if code, body := get(t, "/healthz"); code != http.StatusOK || strings.TrimSpace(body) != "ok" {
+		t.Fatalf("healthz = %d %q", code, body)
 	}
 }
