@@ -54,3 +54,9 @@ func TestHace(t *testing.T) {
 		}
 	}
 }
+
+func TestCandidatoDeIntegracion(t *testing.T) {
+	if code, _ := get(t, "/healthz"); code != http.StatusOK {
+		t.Fatalf("healthz = %d", code)
+	}
+}
