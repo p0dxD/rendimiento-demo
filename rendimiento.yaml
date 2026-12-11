@@ -17,3 +17,8 @@ services:
 # Trazas para el universo de rendimiento: Go no tiene agente, así que
 # tracing.go las manda con el SDK de OpenTelemetry, a donde diga la plataforma.
 observe: true
+# Ambientes: cada envío a main corre primero en pruebas
+# (abi-pruebas.joserod.space, con la variante X-pruebas de cada secreto) y
+# llega a producción cuando alguien lo promueve en la pestaña Versiones.
+environments:
+- pruebas
