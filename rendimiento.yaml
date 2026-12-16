@@ -13,7 +13,7 @@ services:
   size: small
   test:
     command: go test ./...
-    image: golang:1.24
+    image: golang:1.27
 # Trazas para el universo de rendimiento: Go no tiene agente, así que
 # tracing.go las manda con el SDK de OpenTelemetry, a donde diga la plataforma.
 observe: true
