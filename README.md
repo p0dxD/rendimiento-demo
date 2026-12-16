@@ -12,3 +12,5 @@ No tiene Dockerfile ni `rendimiento.yaml` a propósito: rendimiento detecta Go y
 go test ./...
 go run .   # http://localhost:8080
 ```
+
+La publicación de esta revisión se verifica con la cola de integración de rendimiento.
